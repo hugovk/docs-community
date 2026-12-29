@@ -8,7 +8,7 @@
 - [**Past Meeting reports**](https://docs-community.readthedocs.io/monthly-meeting/) (the latest one might be an [**unmerged PR**](https://github.com/python/docs-community/pulls))
 - **Calendar event:** We have an [iCalendar](https://docs-community.readthedocs.io/docs-community-meetings.ics)!
 - **How to participate:**
-  -  We are using Discord: <https://discord.gg/wESBgA6Y?event=1389130476555337908>
+  -  We are using Google Meet: <https://meet.google.com/fnx-pkze-aoo>
   -  See the [documentation](https://docs-community.readthedocs.io/community/monthly-meeting.html)
      for more information.
 :::

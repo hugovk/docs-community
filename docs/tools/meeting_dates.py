@@ -94,6 +94,7 @@ def generate_ics(app, exception):
             f"DTEND:{end.strftime('%Y%m%dT%H%M%SZ')}",
             "SUMMARY:Python Docs WG monthly meeting",
             "DESCRIPTION:Agenda: https://hackmd.io/@encukou/pydocswg1",
+            " \\nGoogle Meet: https://meet.google.com/fnx-pkze-aoo",
             " \\nDiscord channel: https://discord.gg/yhvN2ECXSM",
             "END:VEVENT",
         ]

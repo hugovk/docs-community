@@ -4,7 +4,7 @@ Documentation Community Monthly Meetings
 ========================================
 
 Monthly meetings are held on the first Tuesday of the month
-on the `Discord server <https://discord.gg/sMWqvzXvde>`_ and last one hour.
+on the `Google Meet <https://meet.google.com/fnx-pkze-aoo>`__ and last one hour.
 Upcoming meeting dates and times:
 
 .. meeting-dates::
